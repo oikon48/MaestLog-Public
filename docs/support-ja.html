@@ -5,41 +5,120 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>サポート - MaestLog</title>
     <style>
+        :root {
+            --bg-primary: #f8f9fa;
+            --bg-secondary: #ffffff;
+            --text-primary: #1d1d1f;
+            --text-secondary: #333;
+            --text-muted: #666;
+            --accent-primary: #007aff;
+            --border-color: #e5e5e7;
+            --shadow-light: rgba(0, 0, 0, 0.1);
+            --gradient-start: #f5f7fa;
+            --gradient-end: #c3cfe2;
+            --faq-bg: #f8f9fa;
+            --faq-question-bg: #e9ecef;
+            --faq-question-hover: #dee2e6;
+            --faq-border: #dee2e6;
+            --legal-link-bg: #6c757d;
+            --legal-link-hover: #5a6268;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-primary: #0f0f0f;
+                --bg-secondary: #1a1a1a;
+                --text-primary: #f0f0f0;
+                --text-secondary: #e5e5e7;
+                --text-muted: #a0a0a0;
+                --accent-primary: #55b4ff;
+                --border-color: #3a3a3a;
+                --shadow-light: rgba(0, 0, 0, 0.3);
+                --gradient-start: #1a1a1a;
+                --gradient-end: #2a2a2a;
+                --faq-bg: #1a1a1a;
+                --faq-question-bg: #2a2a2a;
+                --faq-question-hover: #333333;
+                --faq-border: #3a3a3a;
+                --legal-link-bg: #3a3a3a;
+                --legal-link-hover: #4a4a4a;
+            }
+        }
+
+        [data-theme="dark"] {
+            --bg-primary: #0f0f0f;
+            --bg-secondary: #1a1a1a;
+            --text-primary: #f0f0f0;
+            --text-secondary: #e5e5e7;
+            --text-muted: #a0a0a0;
+            --accent-primary: #55b4ff;
+            --border-color: #3a3a3a;
+            --shadow-light: rgba(0, 0, 0, 0.3);
+            --gradient-start: #1a1a1a;
+            --gradient-end: #2a2a2a;
+            --faq-bg: #1a1a1a;
+            --faq-question-bg: #2a2a2a;
+            --faq-question-hover: #333333;
+            --faq-border: #3a3a3a;
+            --legal-link-bg: #3a3a3a;
+            --legal-link-hover: #4a4a4a;
+        }
+
+        [data-theme="light"] {
+            --bg-primary: #f8f9fa;
+            --bg-secondary: #ffffff;
+            --text-primary: #1d1d1f;
+            --text-secondary: #333;
+            --text-muted: #666;
+            --accent-primary: #007aff;
+            --border-color: #e5e5e7;
+            --shadow-light: rgba(0, 0, 0, 0.1);
+            --gradient-start: #f5f7fa;
+            --gradient-end: #c3cfe2;
+            --faq-bg: #f8f9fa;
+            --faq-question-bg: #e9ecef;
+            --faq-question-hover: #dee2e6;
+            --faq-border: #dee2e6;
+            --legal-link-bg: #6c757d;
+            --legal-link-hover: #5a6268;
+        }
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', sans-serif;
             line-height: 1.6;
             max-width: 900px;
             margin: 0 auto;
             padding: 20px;
-            background-color: #f8f9fa;
-            color: #333;
+            background-color: var(--bg-primary);
+            color: var(--text-secondary);
+            transition: background-color 0.3s ease, color 0.3s ease;
         }
         .container {
-            background: white;
+            background: var(--bg-secondary);
             padding: 40px;
             border-radius: 12px;
-            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+            box-shadow: 0 2px 20px var(--shadow-light);
         }
         h1 {
-            color: #1d1d1f;
+            color: var(--text-primary);
             text-align: center;
             margin-bottom: 10px;
             font-size: 2.5rem;
         }
         .subtitle {
             text-align: center;
-            color: #666;
+            color: var(--text-muted);
             font-size: 1.2rem;
             margin-bottom: 40px;
         }
         h2 {
-            color: #007aff;
-            border-bottom: 2px solid #007aff;
+            color: var(--accent-primary);
+            border-bottom: 2px solid var(--accent-primary);
             padding-bottom: 8px;
             margin-top: 40px;
         }
         .app-description {
-            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            background: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
             padding: 30px;
             border-radius: 12px;
             margin: 30px 0;
@@ -52,20 +131,20 @@
             margin: 30px 0;
         }
         .feature-card {
-            background: #f8f9fa;
+            background: var(--faq-bg);
             padding: 25px;
             border-radius: 10px;
-            border-left: 4px solid #007aff;
+            border-left: 4px solid var(--accent-primary);
         }
         .feature-card h3 {
-            color: #1d1d1f;
+            color: var(--text-primary);
             margin-top: 0;
             display: flex;
             align-items: center;
             gap: 10px;
         }
         .contact-section {
-            background: #007aff;
+            background: var(--accent-primary);
             color: white;
             padding: 30px;
             border-radius: 12px;
@@ -75,7 +154,7 @@
         .contact-button {
             display: inline-block;
             background: white;
-            color: #007aff;
+            color: var(--accent-primary);
             padding: 12px 30px;
             border-radius: 25px;
             text-decoration: none;
@@ -87,24 +166,24 @@
             transform: translateY(-2px);
         }
         .faq-item {
-            background: #f8f9fa;
+            background: var(--faq-bg);
             margin: 15px 0;
             border-radius: 8px;
             overflow: hidden;
         }
         .faq-question {
-            background: #e9ecef;
+            background: var(--faq-question-bg);
             padding: 20px;
             cursor: pointer;
             font-weight: 600;
             transition: background-color 0.3s;
         }
         .faq-question:hover {
-            background: #dee2e6;
+            background: var(--faq-question-hover);
         }
         .faq-answer {
             padding: 20px;
-            border-top: 1px solid #dee2e6;
+            border-top: 1px solid var(--faq-border);
         }
         .legal-links {
             display: flex;
@@ -114,7 +193,7 @@
             flex-wrap: wrap;
         }
         .legal-link {
-            background: #6c757d;
+            background: var(--legal-link-bg);
             color: white;
             padding: 10px 20px;
             border-radius: 5px;
@@ -122,15 +201,42 @@
             transition: background-color 0.3s;
         }
         .legal-link:hover {
-            background: #5a6268;
+            background: var(--legal-link-hover);
         }
         .back-link {
             text-align: center;
             margin: 30px 0;
         }
         .back-link a {
-            color: #007aff;
+            color: var(--accent-primary);
             text-decoration: none;
+        }
+        .theme-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: var(--bg-secondary);
+            border: 2px solid var(--border-color);
+            border-radius: 30px;
+            padding: 10px 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-primary);
+            box-shadow: 0 2px 10px var(--shadow-light);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        .theme-toggle:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px var(--shadow-light);
+        }
+        .theme-icon {
+            font-size: 18px;
+            line-height: 1;
         }
         @media (max-width: 768px) {
             .container {
@@ -142,10 +248,22 @@
             .features-grid {
                 grid-template-columns: 1fr;
             }
+            .theme-toggle {
+                top: 10px;
+                right: 10px;
+                padding: 8px 16px;
+                font-size: 12px;
+            }
         }
     </style>
 </head>
 <body>
+    <!-- Dark Mode Toggle Button -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="theme-icon" id="themeIcon">🌙</span>
+        <span id="themeText">ダーク</span>
+    </button>
+
     <div class="container">
         <h1>🎼 MaestLog</h1>
         <p class="subtitle">サポート・ヘルプページ</p>
@@ -218,7 +336,7 @@
             <a href="index.html">← メインページに戻る</a>
         </div>
 
-        <div style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #e5e5e7; color: #666;">
+        <div style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border-color); color: var(--text-muted);">
             <p>© 2025 MaestLog. All rights reserved.<br>
             Version 1.0 | Last updated: 2025-09-24</p>
         </div>
@@ -244,6 +362,48 @@
         // Initially hide all answers
         document.querySelectorAll('.faq-answer').forEach(answer => {
             answer.style.display = 'none';
+        });
+
+        // Dark Mode Toggle Script
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const themeText = document.getElementById('themeText');
+        const html = document.documentElement;
+
+        function getPreferredTheme() {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme) {
+                return savedTheme;
+            }
+            return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+
+        function setTheme(theme) {
+            html.setAttribute('data-theme', theme);
+            localStorage.setItem('theme', theme);
+
+            if (theme === 'dark') {
+                themeIcon.textContent = '☀️';
+                themeText.textContent = 'ライト';
+            } else {
+                themeIcon.textContent = '🌙';
+                themeText.textContent = 'ダーク';
+            }
+        }
+
+        function toggleTheme() {
+            const currentTheme = html.getAttribute('data-theme') || getPreferredTheme();
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            setTheme(newTheme);
+        }
+
+        setTheme(getPreferredTheme());
+        themeToggle.addEventListener('click', toggleTheme);
+
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+            if (!localStorage.getItem('theme')) {
+                setTheme(e.matches ? 'dark' : 'light');
+            }
         });
     </script>
 </body>
