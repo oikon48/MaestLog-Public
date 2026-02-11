@@ -124,26 +124,62 @@
         </div>
 
         <div class="section">
-            <h2>7. 子供のプライバシー</h2>
+            <h2>7. Webインポート機能（プレミアム限定）</h2>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">7.1 機能概要</h3>
+            <p>プレミアム会員向けに、ブラウザの共有メニュー（Share Extension）からWebページのコンサート情報を直接インポートする機能を提供しています。</p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">7.2 送信されるデータ</h3>
+            <p>共有されたWebページのURLとテキスト内容が解析のために送信されます。個人情報、閲覧履歴、Cookieは含まれません。</p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">7.3 データの送信先</h3>
+            <p>Webページの内容はFirebase Cloud Functionsに送信され、コンサート情報の抽出のためGoogle LLC（米国）が提供するGoogle Gemini 2.5 Flash APIに転送されます。<br>
+            Googleのプライバシーポリシー: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">7.4 データの保持期間</h3>
+            <p>送信されたWebページの内容は処理完了後に<strong>即座に削除</strong>されます（保持期間: 0秒）。FirebaseもGoogleもコンテンツを保持しません。</p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">7.5 機能の無効化</h3>
+            <p>この機能は、お客様が明示的にWebページをMaestLogに共有した場合のみ作動します。バックグラウンドでのデータ収集は行いません。</p>
+        </div>
+
+        <div class="section">
+            <h2>8. 音楽サービスリンク</h2>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">8.1 機能概要</h3>
+            <p>コンサート詳細画面から、外部音楽サービス（YouTube、Apple Music、Spotify）で楽曲を直接検索できます。</p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">8.2 送信されるデータ</h3>
+            <p>選択した音楽サービスにURLスキーム経由で検索クエリ（作曲家名と曲名）のみが送信されます。個人情報、視聴履歴、デバイス識別子は送信されません。</p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">8.3 データの送信先</h3>
+            <p>検索クエリは、選択した音楽サービス（YouTube/Google LLC、Apple Music/Apple Inc.、またはSpotify/Spotify AB）のURLスキームを通じて直接送信されます。MaestLogはこれらのリクエストの仲介を行いません。</p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">8.4 ユーザーの制御</h3>
+            <p>演目をタップするたびに音楽サービス選択ダイアログが表示されます。検索ごとに使用するサービスを選択できます。お客様の明示的な選択なしにデフォルトが保存されることはありません。</p>
+        </div>
+
+        <div class="section">
+            <h2>9. 子供のプライバシー</h2>
             <p>私たちのアプリは13歳未満の子供から意図的に情報を収集しません。このアプリは、クラシック音楽に興味がある一般の視聴者向けに設計されています。</p>
         </div>
 
         <div class="section">
-            <h2>8. 国際的なデータ転送</h2>
-            <p>コンサート記録データはデバイス上に残り国際転送されません。ただし、RevenueCat（米国拠点）へのサブスクリプション情報、Apple（各国サーバー）への認証情報、およびAI画像解析のためGoogle LLC（米国）への画像データは、各社の適切な保護基準のもと国際転送される場合があります。</p>
+            <h2>10. 国際的なデータ転送</h2>
+            <p>コンサート記録データはデバイス上に残り国際転送されません。ただし、RevenueCat（米国拠点）へのサブスクリプション情報、Apple（各国サーバー）への認証情報、AI解析のためGoogle LLC（米国）への画像データおよびWebページ内容、音楽サービス（YouTube、Apple Music、Spotify）への検索クエリは、各社の適切な保護基準のもと国際転送される場合があります。</p>
         </div>
 
         <div class="section">
-            <h2>9. このポリシーの変更</h2>
+            <h2>11. このポリシーの変更</h2>
             <p>このプライバシーポリシーを随時更新することがあります。「最終更新日」を更新することで、変更をお知らせします。</p>
         </div>
 
         <div class="contact">
-            <h2>10. お問い合わせ</h2>
+            <h2>12. お問い合わせ</h2>
             <p>このプライバシーポリシーに関するご質問は、<a href="mailto:sho.yuba48@gmail.com">sho.yuba48@gmail.com</a>までお問い合わせください。</p>
         </div>
 
-        <p class="last-updated">最終更新日：2025年11月3日</p>
+        <p class="last-updated">最終更新日：2026年2月11日</p>
     </div>
 </body>
 </html>

@@ -124,26 +124,62 @@
         </div>
 
         <div class="section">
-            <h2>7. Children's Privacy</h2>
+            <h2>7. Web Import Feature (Premium Only)</h2>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">7.1 Feature Overview</h3>
+            <p>Premium members can import concert information directly from web pages using the browser's Share menu (Share Extension).</p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">7.2 Data Transmitted</h3>
+            <p>The URL and text content of the shared web page are transmitted for analysis. No personal information, browsing history, or cookies are included.</p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">7.3 Data Recipient</h3>
+            <p>Web page content is sent to Firebase Cloud Functions, which forwards it to Google Gemini 2.5 Flash API provided by Google LLC (USA) for concert information extraction.<br>
+            Google's Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">7.4 Data Retention Period</h3>
+            <p>Transmitted web page content is <strong>immediately deleted</strong> after processing (retention period: 0 seconds). Neither Firebase nor Google retains the content.</p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">7.5 Feature Disabling</h3>
+            <p>This feature is only activated when you explicitly share a web page to MaestLog. No background data collection occurs.</p>
+        </div>
+
+        <div class="section">
+            <h2>8. Music Service Links</h2>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">8.1 Feature Overview</h3>
+            <p>You can search for works on external music services (YouTube, Apple Music, Spotify) directly from the concert detail screen.</p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">8.2 Data Transmitted</h3>
+            <p>Only the search query (composer name and work title) is passed to the selected music service via URL scheme. No personal information, listening history, or device identifiers are transmitted.</p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">8.3 Data Recipient</h3>
+            <p>Search queries are sent directly to the selected music service (YouTube/Google LLC, Apple Music/Apple Inc., or Spotify/Spotify AB) via their respective URL schemes. MaestLog does not act as an intermediary for these requests.</p>
+
+            <h3 style="color: #007aff; font-size: 1.1em; margin-top: 20px;">8.4 User Control</h3>
+            <p>A music service selection dialog is shown each time you tap a program item. You choose which service to use for each search. No default is stored without your explicit choice.</p>
+        </div>
+
+        <div class="section">
+            <h2>9. Children's Privacy</h2>
             <p>Our app does not knowingly collect information from children under 13. The app is designed for general audiences interested in classical music.</p>
         </div>
 
         <div class="section">
-            <h2>8. International Data Transfers</h2>
-            <p>Concert record data remains on your device without international transfer. However, subscription information to RevenueCat (US-based), authentication information to Apple (various countries), and image data to Google LLC (USA) for AI image analysis may be transferred internationally under appropriate protection standards.</p>
+            <h2>10. International Data Transfers</h2>
+            <p>Concert record data remains on your device without international transfer. However, subscription information to RevenueCat (US-based), authentication information to Apple (various countries), image data and web page content to Google LLC (USA) for AI analysis, and search queries to music services (YouTube, Apple Music, Spotify) may be transferred internationally under appropriate protection standards.</p>
         </div>
 
         <div class="section">
-            <h2>9. Changes to This Policy</h2>
+            <h2>11. Changes to This Policy</h2>
             <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date.</p>
         </div>
 
         <div class="contact">
-            <h2>10. Contact Us</h2>
+            <h2>12. Contact Us</h2>
             <p>If you have questions about this Privacy Policy, please contact us at <a href="mailto:sho.yuba48@gmail.com">sho.yuba48@gmail.com</a></p>
         </div>
 
-        <p class="last-updated">Last updated: November 3, 2025</p>
+        <p class="last-updated">Last updated: February 11, 2026</p>
     </div>
 </body>
 </html>
